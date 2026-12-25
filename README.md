@@ -1,6 +1,6 @@
 # Sales Performance Dashboard (Excel)
 
-![Dashboard](dashboard.png)
+![Dashboard](Superstore%20salesDashboard.png)
 
 ## Features
 - PivotTables, PivotCharts, slicers and timeline
